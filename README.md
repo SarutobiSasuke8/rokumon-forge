@@ -247,3 +247,7 @@ GitHub Actions runs both on every pull request (`.github/workflows/checks.yml`).
 | `.github/workflows/checks.yml` | Runs both on pull requests. | No |
 
 The hub entry is `/games/rokumon-forge/index.html`. The manifest budget is one megabyte and eight files. The shipped bundle is three files.
+
+## Cover art
+
+`media/cover.webp` is the catalogue cover (1586 × 992, title baked in). `media/cover.svg` is its editable source, drawn in code with no third-party art or fonts embedded. The manifest points at `/media/rokumon-forge/cover.webp`, so hub intake copies the file to `public/media/rokumon-forge/` in the hub repository. Not yet approved as final art.

@@ -24,5 +24,5 @@
 
 - [ ] Art pass beyond the SVG silhouettes: hearth, anvil, weapon plates
 - [ ] Sound pass: a fuller hammer, quench hiss, an optional ambient bed
-- [ ] Cover, hero and screenshots for the hub manifest
+- [ ] Cover, hero and screenshots for the hub manifest (first cover added 18 December in `media/`; screenshots and logo still open)
 - [ ] A late-game goal past the claymore so later rekindles mean more than +15%
